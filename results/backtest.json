@@ -1,0 +1,153 @@
+{
+  "generatedAt": "2026-12-31T01:52:14.676Z",
+  "methodology": "Kraken public 1h & 4h OHLC across all 8 FX pairs with NY 17:00 ET trading-day splits (close-to-close, 260 annualization), causal carry-forward cross rates, 120-bar EMA warmup, single-counted 2bps one-way spread/slippage baked into fill prices, weekend/rollover closures, and overnight financing (3x Wed, 3x Thu for USD-CAD). 1h bars stand in for the 15m leg because Kraken public 15m history spans only ~7.5 days.",
+  "dataSources": [
+    {
+      "symbol": "EUR-USD.KRAKEN",
+      "pair": "EURUSD",
+      "bars1h": 720,
+      "bars4h": 720
+    },
+    {
+      "symbol": "GBP-USD.KRAKEN",
+      "pair": "GBPUSD",
+      "bars1h": 720,
+      "bars4h": 720
+    },
+    {
+      "symbol": "AUD-USD.KRAKEN",
+      "pair": "AUDUSD",
+      "bars1h": 720,
+      "bars4h": 720
+    },
+    {
+      "symbol": "USD-CAD.KRAKEN",
+      "pair": "USDCAD",
+      "bars1h": 720,
+      "bars4h": 720
+    },
+    {
+      "symbol": "USD-CHF.KRAKEN",
+      "pair": "USDCHF",
+      "bars1h": 720,
+      "bars4h": 720
+    },
+    {
+      "symbol": "USD-JPY.MASSIVE_FX",
+      "pair": "USDJPY",
+      "bars1h": 720,
+      "bars4h": 720
+    },
+    {
+      "symbol": "EUR-GBP.MASSIVE_FX",
+      "pair": "EURGBP",
+      "bars1h": 720,
+      "bars4h": 720
+    },
+    {
+      "symbol": "EUR-JPY.MASSIVE_FX",
+      "pair": "EURJPY",
+      "bars1h": 720,
+      "bars4h": 720
+    }
+  ],
+  "windows": {
+    "inSample": {
+      "trades": 40,
+      "fills": 83,
+      "winRatePct": 30,
+      "totalReturnPct": -0.6273,
+      "maxDrawdownPct": 0.655,
+      "mppmGamma10": -0.1195,
+      "mppmGamma3": -0.1189,
+      "totalCostsUsd": 74.31,
+      "totalFinancingUsd": 15.73,
+      "endEquityUsd": 99372.66,
+      "days": 14
+    },
+    "outOfSample": {
+      "trades": 15,
+      "fills": 35,
+      "winRatePct": 33.33,
+      "totalReturnPct": -0.0941,
+      "maxDrawdownPct": 0.1865,
+      "mppmGamma10": -0.0273,
+      "mppmGamma3": -0.0272,
+      "totalCostsUsd": 26.58,
+      "totalFinancingUsd": 9.17,
+      "endEquityUsd": 99905.89,
+      "days": 9
+    },
+    "full": {
+      "trades": 58,
+      "fills": 121,
+      "winRatePct": 32.76,
+      "totalReturnPct": -0.9378,
+      "maxDrawdownPct": 1.0215,
+      "mppmGamma10": -0.1071,
+      "mppmGamma3": -0.1066,
+      "totalCostsUsd": 111.99,
+      "totalFinancingUsd": 28.44,
+      "endEquityUsd": 99062.22,
+      "days": 23
+    }
+  },
+  "sensitivityOos": [
+    {
+      "label": "base_2bps",
+      "trades": 15,
+      "fills": 35,
+      "winRatePct": 33.33,
+      "totalReturnPct": -0.0941,
+      "maxDrawdownPct": 0.1865,
+      "mppmGamma10": -0.0273,
+      "mppmGamma3": -0.0272,
+      "totalCostsUsd": 26.58,
+      "totalFinancingUsd": 9.17,
+      "endEquityUsd": 99905.89,
+      "days": 9
+    },
+    {
+      "label": "wider_spread_2x",
+      "trades": 17,
+      "fills": 39,
+      "winRatePct": 29.41,
+      "totalReturnPct": -0.3011,
+      "maxDrawdownPct": 0.3816,
+      "mppmGamma10": -0.0874,
+      "mppmGamma3": -0.0872,
+      "totalCostsUsd": 61.08,
+      "totalFinancingUsd": 9.38,
+      "endEquityUsd": 99698.95,
+      "days": 9
+    },
+    {
+      "label": "wick_stop_conservative",
+      "trades": 18,
+      "fills": 41,
+      "winRatePct": 22.22,
+      "totalReturnPct": -0.2757,
+      "maxDrawdownPct": 0.327,
+      "mppmGamma10": -0.0799,
+      "mppmGamma3": -0.0798,
+      "totalCostsUsd": 32.54,
+      "totalFinancingUsd": 9.79,
+      "endEquityUsd": 99724.32,
+      "days": 9
+    },
+    {
+      "label": "high_financing_1bps",
+      "trades": 15,
+      "fills": 35,
+      "winRatePct": 33.33,
+      "totalReturnPct": -0.1053,
+      "maxDrawdownPct": 0.1922,
+      "mppmGamma10": -0.0305,
+      "mppmGamma3": -0.0305,
+      "totalCostsUsd": 26.58,
+      "totalFinancingUsd": 20.37,
+      "endEquityUsd": 99894.69,
+      "days": 9
+    }
+  ]
+}

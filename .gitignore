@@ -1,0 +1,8 @@
+node_modules/
+secrets.env
+*.env
+state/
+logs/
+bot.log*
+*.tar.gz
+.DS_Store

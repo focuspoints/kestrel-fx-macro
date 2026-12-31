@@ -1,0 +1,17 @@
+{
+  "name": "kestrel-fx-macro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-timeframe ATR-filtered FX trading engine for predicted-forex-week-01",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "bind": "node src/bind.mjs",
+    "bot": "node src/bot.mjs",
+    "backtest": "node src/backtest.mjs",
+    "test": "node --test test/engine.test.mjs"
+  }
+}
